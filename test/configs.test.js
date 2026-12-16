@@ -16,7 +16,6 @@ const eslintFixtures = {
     jquery: ['widget.js', 'base-rules.js'],
     jest: ['sum.test.js'],
     qunit: ['qunit.test.js'],
-    testcafe: ['testcafe.test.js'],
     'spell-check': ['typo.js'],
     // Projects put the spell check before a framework config
     'spell-check + angular': ['typo.js'],

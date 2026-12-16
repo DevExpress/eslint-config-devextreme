@@ -18,12 +18,11 @@ Each configuration has its own entry point, such as `eslint-config-devextreme/ty
   3. [Spell Check](#spell-check)
   4. [Jest Tests](#jest-tests)
   5. [QUnit Tests](#qunit-tests)
-  6. [TestCafe Tests](#testcafe-tests)
-  7. [React](#react)
-  8. [Angular](#angular)
-  9. [Vue](#vue)
-  10. [jQuery](#jquery)
-  11. [Stylelint](#stylelint)
+  6. [React](#react)
+  7. [Angular](#angular)
+  8. [Vue](#vue)
+  9. [jQuery](#jquery)
+  10. [Stylelint](#stylelint)
 
 ## TypeScript
 
@@ -129,23 +128,6 @@ Lists words that the spell check should ignore.
 
 - **Extended plugins**
   - [`eslintPluginQunitRecommended.plugins.qunit`](https://github.com/platinumazure/eslint-plugin-qunit#recommended)
-
-## TestCafe Tests
-
-- **Usage**
-    Add the following lines to your *eslint.config.mjs* file:
-
-    ```javascript
-    import testcafe from 'eslint-config-devextreme/testcafe';
-
-    export default [
-      ...testcafe,
-    ];
-    ```
-
-- **Required packages**
-  - [@typescript-eslint/eslint-plugin](https://github.com/typescript-eslint/typescript-eslint)
-  - [@stylistic/eslint-plugin](https://github.com/eslint-stylistic/eslint-stylistic)
 
 ## React
 

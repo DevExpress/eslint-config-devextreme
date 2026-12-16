@@ -6,7 +6,6 @@ import jest from "./jest.js";
 import jquery from "./jquery.js";
 import qunit from "./qunit.js";
 import react from "./react.js";
-import testcafe from "./testcafe.js";
 import vue from "./vue.js";
 import stylelint from "./stylelintrc.js";
 
@@ -19,7 +18,6 @@ export {
     jquery,
     qunit,
     react,
-    testcafe,
     vue,
     stylelint
 };

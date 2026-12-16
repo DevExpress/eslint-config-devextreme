@@ -133,12 +133,6 @@ exports[`stylelintrc 1`] = `
 ]
 `;
 
-exports[`testcafe 1`] = `
-[
-  "testcafe.test.js:4:3 error no-param-reassign: Assignment to function parameter 't'."
-]
-`;
-
 exports[`typescript 1`] = `
 [
   "plain.ts:4:1 error no-var: Unexpected var, use let or const instead.",
