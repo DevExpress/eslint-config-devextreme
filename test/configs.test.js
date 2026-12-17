@@ -16,6 +16,8 @@ const eslintFixtures = {
     jquery: ['widget.js', 'base-rules.js'],
     jest: ['sum.test.js'],
     qunit: ['qunit.test.js'],
+    // Projects put the Playwright config after the TypeScript one
+    'typescript + playwright': ['playwright.spec.ts'],
     'spell-check': ['typo.js'],
     // Projects put the spell check before a framework config
     'spell-check + angular': ['typo.js'],

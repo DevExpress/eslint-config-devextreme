@@ -18,11 +18,12 @@ Each configuration has its own entry point, such as `eslint-config-devextreme/ty
   3. [Spell Check](#spell-check)
   4. [Jest Tests](#jest-tests)
   5. [QUnit Tests](#qunit-tests)
-  6. [React](#react)
-  7. [Angular](#angular)
-  8. [Vue](#vue)
-  9. [jQuery](#jquery)
-  10. [Stylelint](#stylelint)
+  6. [Playwright Tests](#playwright-tests)
+  7. [React](#react)
+  8. [Angular](#angular)
+  9. [Vue](#vue)
+  10. [jQuery](#jquery)
+  11. [Stylelint](#stylelint)
 
 ## TypeScript
 
@@ -128,6 +129,27 @@ Lists words that the spell check should ignore.
 
 - **Extended plugins**
   - [`eslintPluginQunitRecommended.plugins.qunit`](https://github.com/platinumazure/eslint-plugin-qunit#recommended)
+
+## Playwright Tests
+
+- **Usage**
+    Add the following lines to your *eslint.config.mjs* file:
+
+    ```javascript
+    import typescript from 'eslint-config-devextreme/typescript';
+    import playwright from 'eslint-config-devextreme/playwright';
+
+    export default [
+      ...typescript,
+      ...playwright,
+    ];
+    ```
+
+    The configuration applies to *.ts* and *.tsx* files. It adjusts the TypeScript configuration for Playwright tests, so add it after that configuration.
+
+- **Required packages**
+  - [@typescript-eslint/eslint-plugin](https://github.com/typescript-eslint/typescript-eslint)
+  - [eslint-plugin-no-only-tests](https://github.com/levibuzolic/eslint-plugin-no-only-tests)
 
 ## React
 

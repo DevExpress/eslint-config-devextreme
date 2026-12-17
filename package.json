@@ -53,6 +53,7 @@
     "./jest": "./jest.js",
     "./jquery": "./jquery.js",
     "./qunit": "./qunit.js",
+    "./playwright": "./playwright.js",
     "./react": "./react.js",
     "./vue": "./vue.js",
     "./stylelintrc": "./stylelintrc.js",
