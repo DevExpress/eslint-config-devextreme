@@ -18,7 +18,7 @@ Each configuration has its own entry point, such as `eslint-config-devextreme/ty
   3. [Spell Check](#spell-check)
   4. [Jest Tests](#jest-tests)
   5. [QUnit Tests](#qunit-tests)
-  6. [TestCafe Tests](#testcafe-tests)
+  6. [Playwright Tests](#playwright-tests)
   7. [React](#react)
   8. [Angular](#angular)
   9. [Vue](#vue)
@@ -130,22 +130,26 @@ Lists words that the spell check should ignore.
 - **Extended plugins**
   - [`eslintPluginQunitRecommended.plugins.qunit`](https://github.com/platinumazure/eslint-plugin-qunit#recommended)
 
-## TestCafe Tests
+## Playwright Tests
 
 - **Usage**
     Add the following lines to your *eslint.config.mjs* file:
 
     ```javascript
-    import testcafe from 'eslint-config-devextreme/testcafe';
+    import typescript from 'eslint-config-devextreme/typescript';
+    import playwright from 'eslint-config-devextreme/playwright';
 
     export default [
-      ...testcafe,
+      ...typescript,
+      ...playwright,
     ];
     ```
 
+    The configuration applies to *.ts* and *.tsx* files. It adjusts the TypeScript configuration for Playwright tests, so add it after that configuration.
+
 - **Required packages**
   - [@typescript-eslint/eslint-plugin](https://github.com/typescript-eslint/typescript-eslint)
-  - [@stylistic/eslint-plugin](https://github.com/eslint-stylistic/eslint-stylistic)
+  - [eslint-plugin-no-only-tests](https://github.com/levibuzolic/eslint-plugin-no-only-tests)
 
 ## React
 
