@@ -198,8 +198,6 @@ const airbnbTypescriptConfig = [
             "no-new-func": "off",
             "@typescript-eslint/no-implied-eval": "error",
             "no-loss-of-precision": "error",
-            "no-loop-func": "off",
-            "@typescript-eslint/no-loop-func": "error",
             "no-magic-numbers": "off",
             "@typescript-eslint/no-magic-numbers": [
                 "off",
@@ -266,7 +264,6 @@ const airbnbTypescriptConfig = [
             ],
             "require-await": "off",
             "@typescript-eslint/require-await": "off",
-            "no-return-await": "off",
             "@typescript-eslint/return-await": [
                 "error",
                 "in-try-catch"
