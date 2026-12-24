@@ -5,8 +5,8 @@ import javascript from "./javascript.js";
 import jest from "./jest.js";
 import jquery from "./jquery.js";
 import qunit from "./qunit.js";
+import playwright from "./playwright.js";
 import react from "./react.js";
-import testcafe from "./testcafe.js";
 import vue from "./vue.js";
 import stylelint from "./stylelintrc.js";
 
@@ -18,8 +18,8 @@ export {
     jest,
     jquery,
     qunit,
+    playwright,
     react,
-    testcafe,
     vue,
     stylelint
 };
