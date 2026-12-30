@@ -133,9 +133,11 @@ exports[`stylelintrc 1`] = `
 ]
 `;
 
-exports[`testcafe 1`] = `
+exports[`typescript + playwright 1`] = `
 [
-  "testcafe.test.js:4:3 error no-param-reassign: Assignment to function parameter 't'."
+  "playwright.spec.ts:10:3 warning class-methods-use-this: Expected 'this' to be used by class method 'name'.",
+  "playwright.spec.ts:15:1 error @typescript-eslint/explicit-function-return-type: Missing return type on function.",
+  "playwright.spec.ts:25:6 error no-only-tests/no-only-tests: test.only not permitted"
 ]
 `;
 
